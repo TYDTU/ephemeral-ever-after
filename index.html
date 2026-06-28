@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ephemeral Ever After | Dolls, Relics, and Tiny Haunted Endings</title>
+    <meta
+      name="description"
+      content="A boutique art-doll and curiosity shop for haunted heirlooms, limited collectible dolls, relics, prints, and custom creations."
+    />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <a class="brand" href="#home" aria-label="Ephemeral Ever After home">
+        <img class="brand-logo" src="assets/logo-mark-transparent.png" alt="" aria-hidden="true" />
+        <span>
+          <strong>Ephemeral Ever After</strong>
+          <small>Dolls, Relics, and Tiny Haunted Endings</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle icon-button" type="button" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#shop">Shop Dolls</a>
+        <a href="#curiosities">Curiosities</a>
+        <a href="#prints">Art Prints</a>
+        <a href="#custom">Custom Creations</a>
+        <a href="#lore">Lore</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button search-toggle" type="button" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m16.5 16.5 4 4" /></svg>
+        </button>
+        <button class="icon-button cart-button" type="button" aria-label="Cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h15l-2 9H8L6 3H3" /><circle cx="9" cy="20" r="1" /><circle cx="18" cy="20" r="1" /></svg>
+          <span class="cart-count">0</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="search-panel" hidden>
+      <label for="site-search">Search the atelier</label>
+      <div class="search-row">
+        <input id="site-search" type="search" placeholder="Try Edith, cloche, print..." />
+        <button class="button button-dark" type="button">Search</button>
+      </div>
+    </div>
+
+    <main>
+      <section class="hero page-section active" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Limited art dolls and curiosities</p>
+          <h1>Haunted heirlooms for the dearly peculiar.</h1>
+          <p>
+            Ephemeral Ever After creates collectible art dolls and curiosities that whisper of forgotten
+            stories, delicate magic, and the beauty of the beautifully strange.
+          </p>
+          <div class="button-row">
+            <a class="button button-dark" href="#shop">Shop the Collection</a>
+            <a class="button button-light" href="#lore">Meet the Family</a>
+          </div>
+        </div>
+        <div class="hero-image actual-dolls" aria-label="The Ephemeral Ever After doll collection">
+          <img src="assets/dolls/edith-anne-transparent.png" alt="Edith Anne art doll with antlers, pink bows, and gauzy textile wrapping" />
+          <img src="assets/dolls/iris-anne-transparent.png" alt="Iris Anne art doll in a storm blue dress with antlers and bows" />
+          <img src="assets/dolls/cora-anne-transparent.png" alt="Cora Anne art doll in a moss green dress with antlers and bows" />
+          <img src="assets/dolls/lorna-anne-transparent.png" alt="Lorna Anne art doll in a bruised plum dress with antlers and bows" />
+        </div>
+      </section>
+
+      <section class="section" id="featured">
+        <div class="section-heading">
+          <p class="eyebrow">Featured Collection</p>
+          <h2>The Anne Family</h2>
+        </div>
+        <div class="product-grid featured-grid" data-product-grid="dolls"></div>
+      </section>
+
+      <section class="section page-section" id="shop">
+        <div class="section-heading wide">
+          <p class="eyebrow">Shop Dolls</p>
+          <h2>Available, adopted, and one-of-one companions.</h2>
+        </div>
+        <div class="shop-layout">
+          <aside class="filters" aria-label="Doll filters">
+            <h3>Filters</h3>
+            <button class="filter active" data-filter="all">All Dolls</button>
+            <button class="filter" data-filter="Available Now">Available Now</button>
+            <button class="filter" data-filter="Sold / Adopted">Sold / Adopted</button>
+            <button class="filter" data-filter="One of One">One of One</button>
+            <button class="filter" data-filter="Limited Edition">Limited Edition</button>
+            <button class="filter" data-filter="Custom Eligible">Custom Eligible</button>
+            <hr />
+            <p>By Color</p>
+            <button class="filter swatch-filter" data-filter="Dusty Rose"><span style="--swatch:#B0868A"></span>Dusty Rose</button>
+            <button class="filter swatch-filter" data-filter="Moss"><span style="--swatch:#6A6F4F"></span>Moss</button>
+            <button class="filter swatch-filter" data-filter="Storm Blue"><span style="--swatch:#4A5A6A"></span>Storm Blue</button>
+            <button class="filter swatch-filter" data-filter="Bruised Plum"><span style="--swatch:#633049"></span>Bruised Plum</button>
+            <hr />
+            <p>By Collection</p>
+            <button class="filter" data-filter="The Anne Family">The Anne Family</button>
+            <button class="filter" data-filter="Future Collections">Future Collections</button>
+          </aside>
+          <div class="product-grid shop-grid" data-product-grid="shop"></div>
+        </div>
+      </section>
+
+      <section class="section page-section" id="curiosities">
+        <div class="section-heading wide">
+          <p class="eyebrow">Curiosities & Relics</p>
+          <h2>Small handmade goods from the same strange little world.</h2>
+        </div>
+        <div class="small-card-grid" data-product-grid="curiosities"></div>
+      </section>
+
+      <section class="section page-section" id="prints">
+        <div class="section-heading wide">
+          <p class="eyebrow">Art Prints</p>
+          <h2>Portraits, botanical studies, and keepsake paper goods.</h2>
+        </div>
+        <div class="small-card-grid" data-product-grid="prints"></div>
+      </section>
+
+      <section class="section lore-band page-section" id="lore">
+        <div class="lore-card">
+          <p class="eyebrow">Lore</p>
+          <h2>The Anne Family</h2>
+          <p>
+            Edith Anne once kept a quiet cottage at the edge of the woods, where stories thinned and
+            the veil grew soft. There, she stitched her daughters from moonlit dreams and whispered
+            promises. Iris, who watches. Cora, who dreams. Lorna, who remembers.
+          </p>
+          <p><em>They wait now, for a kindred soul to take them home.</em></p>
+        </div>
+      </section>
+
+      <section class="section page-section" id="custom">
+        <div class="custom-grid">
+          <div>
+            <p class="eyebrow">Custom Creations</p>
+            <h2>Commission a strange little someone.</h2>
+            <p>
+              Custom creations are made in the spirit of Ephemeral Ever After: eerie, tender, poetic,
+              and peculiar. Each piece begins with a mood, a name, a color story, or a tiny tragedy.
+            </p>
+            <div class="info-list">
+              <article><h3>How it works</h3><p>Share a mood, palette, story fragment, and preferred piece type. You will receive a concept note before work begins.</p></article>
+              <article><h3>Starting range</h3><p>Placeholder: dolls from $275, relics and miniatures from $65, complex sets quoted individually.</p></article>
+              <article><h3>Timeline</h3><p>Placeholder: 6-12 weeks depending on scale, materials, and the current atelier queue.</p></article>
+              <article><h3>Boundaries</h3><p>Custom work can echo color, feeling, and symbolism. Existing dolls are not copied exactly.</p></article>
+            </div>
+          </div>
+          <form class="inquiry-form" id="contact" aria-label="Custom creation inquiry form">
+            <h3>Inquiry Form</h3>
+            <input type="text" name="name" placeholder="Name" required />
+            <input type="email" name="email" placeholder="Email" required />
+            <select name="piece">
+              <option>Desired piece type</option>
+              <option>Art doll</option>
+              <option>Relic or curiosity</option>
+              <option>Print and keepsake set</option>
+            </select>
+            <input type="text" name="palette" placeholder="Color palette" />
+            <input type="text" name="mood" placeholder="Mood words" />
+            <textarea name="story" placeholder="Story or concept"></textarea>
+            <input type="text" name="budget" placeholder="Budget range" />
+            <input type="text" name="deadline" placeholder="Deadline" />
+            <button class="button button-dark" type="submit">Send Inquiry</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="section detail-section page-section" id="details" hidden>
+        <button class="text-button" type="button" data-back-to-shop>Back to Shop Dolls</button>
+        <div class="detail-grid" data-product-detail></div>
+      </section>
+
+      <section class="section page-section" id="about">
+        <div class="about-panel">
+          <p class="eyebrow">About the Atelier</p>
+          <h2>Collectible art objects with character, story, and limited availability.</h2>
+          <p>
+            Each doll and relic is built for collectors who love quiet magic, antique textures, handmade
+            irregularity, and stories small enough to hold in two hands. Pieces are released in limited
+            drops, with one-of-one dolls receiving signed story cards and certificates of authenticity.
+          </p>
+        </div>
+      </section>
+
+      <section class="newsletter section">
+        <div>
+          <p class="eyebrow">Atelier Notes</p>
+          <h2>Join Our Coven</h2>
+          <p>Be the first to know of new creations, collection drops, and whispered tales from the atelier.</p>
+        </div>
+        <form class="email-form">
+          <input type="email" placeholder="Email address" aria-label="Email address" required />
+          <button class="button button-dark" type="submit">Join the List</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <a class="brand" href="#home">
+          <img class="brand-logo footer-logo" src="assets/logo-transparent.png" alt="" aria-hidden="true" />
+          <span><strong>Ephemeral Ever After</strong><small>Dolls, Relics, and Tiny Haunted Endings</small></span>
+        </a>
+      </div>
+      <div>
+        <h3>Shop</h3>
+        <a href="#shop">Dolls</a>
+        <a href="#curiosities">Curiosities</a>
+        <a href="#prints">Art Prints</a>
+        <a href="#custom">Custom Creations</a>
+      </div>
+      <div>
+        <h3>Info</h3>
+        <a href="#lore">Lore</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#top">Search</a>
+      </div>
+      <div>
+        <h3>Policies</h3>
+        <a href="#about">Shipping</a>
+        <a href="#about">Care</a>
+        <a href="#about">Authenticity</a>
+        <a href="#about">Returns</a>
+      </div>
+      <div class="socials" aria-label="Social links">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Pinterest">PI</a>
+        <a href="#" aria-label="Email">EM</a>
+      </div>
+      <p class="copyright">Copyright 2026 Ephemeral Ever After. All tiny endings reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
